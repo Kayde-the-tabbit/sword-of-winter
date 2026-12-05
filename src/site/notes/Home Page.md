@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T11:33:42.807-06:00","dg-note-properties":{}}
 ---
 
 # Welcome to Niflgi
@@ -18,4 +18,12 @@ This Digital Garden is a journal of Divinious the Tabbit.
 
 # Session Logs
 
+Below you will find links to the logs, these are AI summaries and can be used for quick notes/highlights.
+
 [[Logs/Session 1 - Log\|Session 1 - Log]]
+
+# Divi's Notes
+
+Good ole' fashion player notes.
+
+[[Divi's Notes/Quest 1 - Cold Depths of the Villiage Ruins\|Quest 1 - Cold Depths of the Villiage Ruins]]
