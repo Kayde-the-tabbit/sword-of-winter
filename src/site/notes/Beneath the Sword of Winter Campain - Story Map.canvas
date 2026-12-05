@@ -40,13 +40,6 @@
 		<div class="canvas-node canvas-node-group has-color" data-node-id="4ff9348857e129c1" style="transform: translate(-396px, -400px); width: 2304px; height: 820px; --canvas-color: #44cf6e; ">
 	<div class="canvas-node-label">The Party</div>
 </div>
-<div class="canvas-node canvas-node-text " data-node-id="42360136fb0dab4f" style="transform: translate(324px, 2040px); width: 838px; height: 440px; ">
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-rendered">
-			<div class="canvas-node-text-content" data-markdown="CjxkaXYgY2xhc3M9InRyYW5zY2x1c2lvbiBpbnRlcm5hbC1lbWJlZCBpcy1sb2FkZWQiPjxhIGNsYXNzPSJtYXJrZG93bi1lbWJlZC1saW5rIiBocmVmPSIvbG9ncy9zZXNzaW9uLTEtbG9nLyM3LWFmdGVybWF0aC1hbmQtbmV3LWxlYWRzIiBhcmlhLWxhYmVsPSJPcGVuIGxpbmsiPjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ic3ZnLWljb24gbHVjaWRlLWxpbmsiPjxwYXRoIGQ9Ik0xMCAxM2E1IDUgMCAwIDAgNy41NC41NGwzLTNhNSA1IDAgMCAwLTcuMDctNy4wN2wtMS43MiAxLjcxIj48L3BhdGg+PHBhdGggZD0iTTE0IDExYTUgNSAwIDAgMC03LjU0LS41NGwtMyAzYTUgNSAwIDAgMCA3LjA3IDcuMDdsMS43MS0xLjcxIj48L3BhdGg+PC9zdmc+PC9hPjxkaXYgY2xhc3M9Im1hcmtkb3duLWVtYmVkIj4KCgoKIyMjIyA3LiBBZnRlcm1hdGggJiBOZXcgTGVhZHMKVGhlIHNoZWVyIGRlc3RydWN0aW9uIG9mIHRoZSBiYXR0bGUgbGVhdmVzIHRoZSBlbmVtaWVzJyBib2RpZXMgdG9vIHB1bHZlcml6ZWQgdG8gaGFydmVzdCwgdGhvdWdoIFNldGFudGEgcmVjb3ZlcnMgdGhyZWUgKipTd29yZCBTaGFyZHMqKiBmcm9tIHRoZSBncm91bmQuIEluc3BlY3RpbmcgdGhlIENyeW9ibGF6J3Mgc2NhdmVuZ2VkIGZ1ciBzYWNrcywgdGhlIHBhcnR5IGZpbmRzIHJhcmUgaGVyYnMgYW5kIHZhbHVhYmxlICoqSWNlcGlsbGFyIFRvdHMqKiB3b3J0aCByb3VnaGx5IDYwMCBHYW1lbHMsIHdoaWNoIE5pZWJlIGluc2lzdHMgdGhlIGhlcm9lcyBrZWVwIGFzIHRoYW5rcy4KCkJlZm9yZSBiZWdpbm5pbmcgdGhlIHRyZWsgYmFjayB0byAqVGhlIFVwcGVyIENyb2NrJ3MgQnJpbmsqLCBOaWViZSBzaGFyZXMgdHdvIGNydWNpYWwgbGVhZHMgZm9yIGZ1dHVyZSBleHBlZGl0aW9uczoKKiAqKlRoZSBQb21lZ3JhbmF0ZSBDb2Nvb246KiogTG9jYXRlZCBkZWVwZXIgdW5kZXJncm91bmQgdG93YXJkIHRoZSBjZW50ZXIgb2YgdGhlIENyb2NrLCB0aGlzIGFkdmVudHVyZXIgaHViIGlzIHdoZXJlIHRoZSBMZXByZWNoYXVuIG1lcmNoYW50ICoqWmFsZGUqKiBjYW4gbGlrZWx5IGJlIGZvdW5k4oCUdGhvdWdoIHRoZSByZWNlbnQgYXZhbGFuY2hlIGhhcyBsaWtlbHkgYmxvY2tlZCB0aGUgdHVubmVscyBsZWFkaW5nIHRoZXJlLgoqICoqVW5leHBsb3JlZCBTaGFmdDoqKiBOZWFyIHRoZSBydWluZWQgdGF2ZXJuIHdoZXJlIGhlIHdhcyBoaWRpbmcsIE5pZWJlIGRpc2NvdmVyZWQgYSBkZWVwLCB1bm5hdHVyYWxseSBzbW9vdGggdmVydGljYWwgc2hhZnQgbGVhZGluZyBzdHJhaWdodCBkb3duIGludG8gdGhlIGVhcnRoLCBzcGFya2luZyBBbWFkZXVzJ3MgY3VyaW9zaXR5IGFib3V0IGhpZGRlbiBhcm1hbWVudHMgYmVuZWF0aCBOaWZsZ2kncyBjb3JlLgoKLS0tCgoKPC9kaXY+PC9kaXY+Cg=="></div>
-		</div>
-	</div>
-</div>
 <div class="canvas-node canvas-node-file " data-node-id="8a3fa3763181686b" data-file-path="Logs/Session 1 - Log.md" style="transform: translate(368px, 1120px); width: 749px; height: 687px; ">
 	<div class="canvas-node-label">Session 1 - Log</div>
 	<div class="canvas-node-container">
@@ -111,19 +104,26 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="a823aa8b631802df" data-file-path="Monster-Log/Cryoblaz - lv 2.md" style="transform: translate(1376px, 1237px); width: 596px; height: 591px; ">
-	<div class="canvas-node-label">Cryoblaz - lv 2</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/monster-log/cryoblaz-lv-2//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
 <div class="canvas-node canvas-node-file " data-node-id="c4e485e777cffc01" data-file-path="PCs/Amadeus.md" style="transform: translate(1460px, -300px); width: 428px; height: 620px; ">
 	<div class="canvas-node-label">Amadeus</div>
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-embed">
 			<iframe src="/p-cs/amadeus//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="42360136fb0dab4f" style="transform: translate(324px, 2040px); width: 838px; height: 440px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="CjxkaXYgY2xhc3M9InRyYW5zY2x1c2lvbiBpbnRlcm5hbC1lbWJlZCBpcy1sb2FkZWQiPjxhIGNsYXNzPSJtYXJrZG93bi1lbWJlZC1saW5rIiBocmVmPSIvbG9ncy9zZXNzaW9uLTEtbG9nLyM3LWFmdGVybWF0aC1hbmQtbmV3LWxlYWRzIiBhcmlhLWxhYmVsPSJPcGVuIGxpbmsiPjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ic3ZnLWljb24gbHVjaWRlLWxpbmsiPjxwYXRoIGQ9Ik0xMCAxM2E1IDUgMCAwIDAgNy41NC41NGwzLTNhNSA1IDAgMCAwLTcuMDctNy4wN2wtMS43MiAxLjcxIj48L3BhdGg+PHBhdGggZD0iTTE0IDExYTUgNSAwIDAgMC03LjU0LS41NGwtMyAzYTUgNSAwIDAgMCA3LjA3IDcuMDdsMS43MS0xLjcxIj48L3BhdGg+PC9zdmc+PC9hPjxkaXYgY2xhc3M9Im1hcmtkb3duLWVtYmVkIj4KCgoKIyMjIyA3LiBBZnRlcm1hdGggJiBOZXcgTGVhZHMKVGhlIHNoZWVyIGRlc3RydWN0aW9uIG9mIHRoZSBiYXR0bGUgbGVhdmVzIHRoZSBlbmVtaWVzJyBib2RpZXMgdG9vIHB1bHZlcml6ZWQgdG8gaGFydmVzdCwgdGhvdWdoIFNldGFudGEgcmVjb3ZlcnMgdGhyZWUgKipTd29yZCBTaGFyZHMqKiBmcm9tIHRoZSBncm91bmQuIEluc3BlY3RpbmcgdGhlIENyeW9ibGF6J3Mgc2NhdmVuZ2VkIGZ1ciBzYWNrcywgdGhlIHBhcnR5IGZpbmRzIHJhcmUgaGVyYnMgYW5kIHZhbHVhYmxlICoqSWNlcGlsbGFyIFRvdHMqKiB3b3J0aCByb3VnaGx5IDYwMCBHYW1lbHMsIHdoaWNoIE5pZWJlIGluc2lzdHMgdGhlIGhlcm9lcyBrZWVwIGFzIHRoYW5rcy4KCkJlZm9yZSBiZWdpbm5pbmcgdGhlIHRyZWsgYmFjayB0byAqVGhlIFVwcGVyIENyb2NrJ3MgQnJpbmsqLCBOaWViZSBzaGFyZXMgdHdvIGNydWNpYWwgbGVhZHMgZm9yIGZ1dHVyZSBleHBlZGl0aW9uczoKKiAqKlRoZSBQb21lZ3JhbmF0ZSBDb2Nvb246KiogTG9jYXRlZCBkZWVwZXIgdW5kZXJncm91bmQgdG93YXJkIHRoZSBjZW50ZXIgb2YgdGhlIENyb2NrLCB0aGlzIGFkdmVudHVyZXIgaHViIGlzIHdoZXJlIHRoZSBMZXByZWNoYXVuIG1lcmNoYW50ICoqWmFsZGUqKiBjYW4gbGlrZWx5IGJlIGZvdW5k4oCUdGhvdWdoIHRoZSByZWNlbnQgYXZhbGFuY2hlIGhhcyBsaWtlbHkgYmxvY2tlZCB0aGUgdHVubmVscyBsZWFkaW5nIHRoZXJlLgoqICoqVW5leHBsb3JlZCBTaGFmdDoqKiBOZWFyIHRoZSBydWluZWQgdGF2ZXJuIHdoZXJlIGhlIHdhcyBoaWRpbmcsIE5pZWJlIGRpc2NvdmVyZWQgYSBkZWVwLCB1bm5hdHVyYWxseSBzbW9vdGggdmVydGljYWwgc2hhZnQgbGVhZGluZyBzdHJhaWdodCBkb3duIGludG8gdGhlIGVhcnRoLCBzcGFya2luZyBBbWFkZXVzJ3MgY3VyaW9zaXR5IGFib3V0IGhpZGRlbiBhcm1hbWVudHMgYmVuZWF0aCBOaWZsZ2kncyBjb3JlLgoKLS0tCgoKPC9kaXY+PC9kaXY+Cg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="a823aa8b631802df" data-file-path="Monster-Log/Cryoblaz - lv 2.md" style="transform: translate(1376px, 1237px); width: 596px; height: 591px; ">
+	<div class="canvas-node-label">Cryoblaz - lv 2</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/monster-log/cryoblaz-lv-2//" class="canvas-file-iframe" loading="lazy"></iframe>
 		</div>
 	</div>
 </div>

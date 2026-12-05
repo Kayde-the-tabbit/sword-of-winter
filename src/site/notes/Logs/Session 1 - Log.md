@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/logs/session-1-log/","ctime":"2026-12-05T10:52:11.739-06:00","mtime":"2026-12-05T11:38:23.919-06:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":null}}
+{"dg-publish":true,"permalink":"/logs/session-1-log/","ctime":"2026-12-05T10:52:11.739-06:00","mtime":"2026-12-05T12:57:42.690-06:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":null}}
 ---
 
 # Beneath the Sword of Winter
@@ -12,7 +12,7 @@
 
 ### The Party
 * [[PCs/Setanta\|Setanta]] A Niflgi native and dwarf adventurer riding a horse named Spritz.
-* [[PCs/Rakka\|Rakka]]A stern Niflgi native familiar with the harsh environment.
+* [[PCs/Rakka\|Rakka]] A stern Niflgi native familiar with the harsh environment.
 * [[PCs/Amadeus\|Amadeus]] A Magitech researcher and gunslinger from another world.
 * [[PCs/Divinious the Tabbit\|Divinious the Tabbit]] A cheerful Tabbit traveler wielding magic and an oversized shovel.
 * [[PCs/Melty\|Melty]] A dramatic Nightmare warrior wielding a massive axe, self-styled as the *"Dreadnought Princess of Abyssalios."*
