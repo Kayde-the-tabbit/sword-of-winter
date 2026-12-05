@@ -1,0 +1,37 @@
+{
+  "/": [
+    "Home Page",
+    "Divi's Notes",
+    "Locations",
+    "Logs",
+    "Monster-Log",
+    "NPCs",
+    "PCs"
+  ],
+  "/Divi's Notes": [
+    "Quest 1 - Cold Depths of the Villiage Ruins"
+  ],
+  "/Locations": [
+    "Guilds"
+  ],
+  "/Locations/Guilds": [
+    "The Snowfield Roses' Pavilion"
+  ],
+  "/Logs": [
+    "Session 1 - Log"
+  ],
+  "/Monster-Log": [
+    "Cryoblaz - lv 2"
+  ],
+  "/NPCs": [
+    "Chelson",
+    "Zalde"
+  ],
+  "/PCs": [
+    "Amadeus",
+    "Divinious the Tabbit",
+    "Melty",
+    "Rakka",
+    "Setanta"
+  ]
+}
