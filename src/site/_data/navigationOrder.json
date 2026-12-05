@@ -1,12 +1,15 @@
 {
   "/": [
     "Home Page",
+    "Logs",
     "Divi's Notes",
     "Locations",
-    "Logs",
     "Monster-Log",
     "NPCs",
     "PCs"
+  ],
+  "/Logs": [
+    "Session 1 - Log"
   ],
   "/Divi's Notes": [
     "Quest 1 - Cold Depths of the Villiage Ruins"
@@ -16,9 +19,6 @@
   ],
   "/Locations/Guilds": [
     "The Snowfield Roses' Pavilion"
-  ],
-  "/Logs": [
-    "Session 1 - Log"
   ],
   "/Monster-Log": [
     "Cryoblaz - lv 2"
