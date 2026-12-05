@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T13:02:20.247-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T13:07:09.049-06:00","dg-note-properties":{}}
 ---
 
 # Welcome to Niflgi
@@ -22,10 +22,7 @@ views:
     name: View
     filters:
       and:
-        - file.inFolder("Logs")
-    sort:
-      - property: file.ctime
-        direction: ASC
+        - file.inFolder("Divi's Notes")
 
 ```
 
