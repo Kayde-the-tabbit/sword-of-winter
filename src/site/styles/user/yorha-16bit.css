@@ -1,0 +1,155 @@
+/* Import 16-bit Arcade & Terminal Pixel Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+
+:root {
+  /* NieR: Automata YoRHa Color Palette */
+  --nier-bg: #d1cdb7;
+  --nier-bg-alt: #c8c3ae;
+  --nier-surface: #dad4bb;
+  --nier-fg: #454138;
+  --nier-fg-muted: #6c6659;
+  --nier-border: #454138;
+  --nier-shadow: #9b9582;
+  --nier-accent: #cd664d;
+  --nier-highlight: #b4af9a;
+
+  /* Override Digital Garden & Obsidian Variables */
+  --background-primary: var(--nier-bg) !important;
+  --background-primary-alt: var(--nier-bg-alt) !important;
+  --background-secondary: var(--nier-surface) !important;
+  --background-secondary-alt: var(--nier-highlight) !important;
+  --text-normal: var(--nier-fg) !important;
+  --text-muted: var(--nier-fg-muted) !important;
+  --text-accent: var(--nier-accent) !important;
+  --text-accent-hover: var(--nier-fg) !important;
+  --interactive-accent: var(--nier-fg) !important;
+  --graph-main: #454138 !important;
+  --graph-muted: #9b9582 !important;
+
+  /* Typography */
+  --font-default: 'VT323', monospace !important;
+  --font-monospace: 'VT323', monospace !important;
+}
+
+/* Global Body & Subtle CRT Scanlines */
+body {
+  background-color: var(--nier-bg) !important;
+  color: var(--nier-fg) !important;
+  font-family: 'VT323', monospace !important;
+  font-size: 21px !important;
+  line-height: 1.5 !important;
+  letter-spacing: 0.02em;
+  background-image: linear-gradient(
+    rgba(69, 65, 56, 0.04) 50%,
+    rgba(0, 0, 0, 0) 50%
+  ) !important;
+  background-size: 100% 4px !important;
+}
+
+/* 16-Bit Pixel Headings with YoRHa Square Bullet Accent */
+h1, h2, h3, h4, h5, h6,
+.cm-header {
+  font-family: 'Press Start 2P', monospace !important;
+  color: var(--nier-fg) !important;
+  text-transform: uppercase;
+  line-height: 1.4 !important;
+  margin-top: 1.6em !important;
+  border-bottom: 3px solid var(--nier-fg);
+  padding-bottom: 8px;
+}
+
+h1 { font-size: 1.35rem !important; }
+h2 { font-size: 1.05rem !important; }
+h3 { font-size: 0.85rem !important; }
+
+h1::before, h2::before {
+  content: "■ ";
+  color: var(--nier-fg);
+}
+
+/* 16-Bit RPG Dialogue Box Styling for Sidebars, Callouts & Search */
+.sidebar,
+.callout,
+.toc,
+.graph,
+.search-box,
+pre,
+blockquote {
+  background-color: var(--nier-surface) !important;
+  border: 3px solid var(--nier-fg) !important;
+  border-radius: 0px !important;
+  box-shadow: 5px 5px 0px var(--nier-shadow) !important;
+  color: var(--nier-fg) !important;
+}
+
+/* Crisp Pixelated Images & Diagrams */
+img {
+  border: 3px solid var(--nier-fg);
+  box-shadow: 4px 4px 0px var(--nier-shadow);
+  image-rendering: pixelated;
+}
+
+/* YoRHa Menu Cursor Selection Hover Effect on Links */
+a,
+.internal-link,
+.filelist a {
+  color: var(--nier-fg) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  padding: 1px 4px;
+  transition: none !important;
+}
+
+a:hover,
+.internal-link:hover,
+.filelist a:hover {
+  background-color: var(--nier-fg) !important;
+  color: var(--nier-bg) !important;
+  text-decoration: none !important;
+}
+
+.filelist a:hover::before {
+  content: "▶ ";
+  color: var(--nier-accent);
+}
+
+/* Tags as YoRHa System Chips */
+a.tag {
+  background-color: var(--nier-fg) !important;
+  color: var(--nier-bg) !important;
+  font-family: 'Press Start 2P', monospace !important;
+  font-size: 0.6rem !important;
+  padding: 5px 8px !important;
+  border-radius: 0px !important;
+  text-decoration: none !important;
+}
+
+a.tag:hover {
+  background-color: var(--nier-accent) !important;
+  color: #ffffff !important;
+}
+
+/* Blockquotes & Code Blocks */
+blockquote {
+  border-left: 8px solid var(--nier-fg) !important;
+  padding: 12px 16px !important;
+}
+
+code {
+  background-color: var(--nier-highlight) !important;
+  color: var(--nier-fg) !important;
+  padding: 2px 6px;
+  border: 1px solid var(--nier-fg);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--nier-bg-alt);
+  border-left: 2px solid var(--nier-fg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--nier-fg);
+}
