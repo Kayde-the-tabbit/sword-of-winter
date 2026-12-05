@@ -4,4 +4,14 @@
 
 # Welcome to Niflgi
 
-This is a test page
+
+This Digital Garden is a journal of Divinious the Tabbit.
+
+
+## Party
+
+[[PCs/Amadeus\|Amadeus]]
+[[PCs/Setanta\|Setanta]]
+[[PCs/Melty\|Melty]]
+[[PCs/Divinious the Tabbit\|Divinious the Tabbit]]
+[[PCs/Rakka\|Rakka]]
