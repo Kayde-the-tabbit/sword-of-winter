@@ -41,14 +41,6 @@
 		<div class="canvas-node canvas-node-group has-color" data-node-id="4ff9348857e129c1" style="transform: translate(-396px, -400px); width: 2304px; height: 820px; --canvas-color: #44cf6e; ">
 	<div class="canvas-node-label">The Party</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="8a3fa3763181686b" data-file-path="Logs/Session 1 - Log.md" style="transform: translate(368px, 1120px); width: 749px; height: 687px; ">
-	<div class="canvas-node-label">Session 1 - Log</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/logs/session-1-log//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
 <div class="canvas-node canvas-node-file " data-node-id="e996beb759081528" data-file-path="PCs/Divinious the Tabbit.md" style="transform: translate(-376px, -300px); width: 400px; height: 691px; ">
 	<div class="canvas-node-label">Divinious the Tabbit</div>
 	<div class="canvas-node-container">
@@ -73,6 +65,38 @@
 		</div>
 	</div>
 </div>
+<div class="canvas-node canvas-node-file " data-node-id="ad964d0541d22a75" data-file-path="PCs/Setanta.md" style="transform: translate(960px, -300px); width: 452px; height: 700px; ">
+	<div class="canvas-node-label">Setanta</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/setanta//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="c4e485e777cffc01" data-file-path="PCs/Amadeus.md" style="transform: translate(1460px, -300px); width: 428px; height: 620px; ">
+	<div class="canvas-node-label">Amadeus</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/amadeus//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="a823aa8b631802df" data-file-path="Monster-Log/Cryoblaz - lv 2.md" style="transform: translate(1376px, 1237px); width: 596px; height: 591px; ">
+	<div class="canvas-node-label">Cryoblaz - lv 2</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/monster-log/cryoblaz-lv-2//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file has-color" data-node-id="57d710c35abf3aa6" data-file-path="Locations/The Pomegranate Cocoon.md" style="transform: translate(0px, 2720px); width: 400px; height: 400px; --canvas-color: #a882ff;">
+	<div class="canvas-node-label">The Pomegranate Cocoon</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/locations/the-pomegranate-cocoon//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
 <div class="canvas-node canvas-node-file " data-node-id="0dd8ad73289ec59b" data-file-path="Divi&#039;s Notes/Quest 1 - Cold Depths of the Villiage Ruins.md" style="transform: translate(-920px, 1139px); width: 693px; height: 394px; ">
 	<div class="canvas-node-label">Quest 1 - Cold Depths of the Villiage Ruins</div>
 	<div class="canvas-node-container">
@@ -89,11 +113,19 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="ad964d0541d22a75" data-file-path="PCs/Setanta.md" style="transform: translate(960px, -300px); width: 452px; height: 700px; ">
-	<div class="canvas-node-label">Setanta</div>
+<div class="canvas-node canvas-node-file has-color" data-node-id="6edbe2a4de4e99a4" data-file-path="Locations/Grove Cocoon.md" style="transform: translate(-176px, 1640px); width: 400px; height: 400px; --canvas-color: #a882ff;">
+	<div class="canvas-node-label">Grove Cocoon</div>
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-embed">
-			<iframe src="/p-cs/setanta//" class="canvas-file-iframe" loading="lazy"></iframe>
+			<iframe src="/locations/grove-cocoon//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="8a3fa3763181686b" data-file-path="Logs/Session 1 - Log.md" style="transform: translate(368px, 1120px); width: 749px; height: 687px; ">
+	<div class="canvas-node-label">Session 1 - Log</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/logs/session-1-log//" class="canvas-file-iframe" loading="lazy"></iframe>
 		</div>
 	</div>
 </div>
@@ -105,14 +137,6 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="c4e485e777cffc01" data-file-path="PCs/Amadeus.md" style="transform: translate(1460px, -300px); width: 428px; height: 620px; ">
-	<div class="canvas-node-label">Amadeus</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/p-cs/amadeus//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
 <div class="canvas-node canvas-node-text " data-node-id="42360136fb0dab4f" style="transform: translate(324px, 2040px); width: 838px; height: 440px; ">
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-rendered">
@@ -120,34 +144,10 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="a823aa8b631802df" data-file-path="Monster-Log/Cryoblaz - lv 2.md" style="transform: translate(1376px, 1237px); width: 596px; height: 591px; ">
-	<div class="canvas-node-label">Cryoblaz - lv 2</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/monster-log/cryoblaz-lv-2//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
 <div class="canvas-node canvas-node-file canvas-node-image " data-node-id="94f11442cd87c015" style="transform: translate(-1360px, 880px); width: 400px; height: 304px; ">
 	<div class="canvas-node-container">
 		<div class="canvas-node-content image-embed">
 			<img src="/img/user/Media/Pasted%20image%2020261205103942.png" alt="Pasted image 20261205103942.png" loading="lazy" />
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="57d710c35abf3aa6" data-file-path="Locations/The Pomegranate Cocoon.md" style="transform: translate(0px, 2720px); width: 400px; height: 400px; --canvas-color: #a882ff;">
-	<div class="canvas-node-label">The Pomegranate Cocoon</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/locations/the-pomegranate-cocoon//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
-<div class="canvas-node canvas-node-file has-color" data-node-id="6edbe2a4de4e99a4" data-file-path="Locations/Grove Cocoon.md" style="transform: translate(-176px, 1640px); width: 400px; height: 400px; --canvas-color: #a882ff;">
-	<div class="canvas-node-label">Grove Cocoon</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/locations/grove-cocoon//" class="canvas-file-iframe" loading="lazy"></iframe>
 		</div>
 	</div>
 </div>
