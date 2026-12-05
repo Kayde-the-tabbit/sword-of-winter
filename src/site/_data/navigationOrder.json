@@ -1,6 +1,7 @@
 {
   "/": [
     "Home Page",
+    "Beneath the Sword of Winter Campain - Story Map",
     "Logs",
     "Divi's Notes",
     "Locations",
@@ -15,7 +16,8 @@
     "Quest 1 - Cold Depths of the Villiage Ruins"
   ],
   "/Locations": [
-    "Guilds"
+    "Guilds",
+    "Niflgi"
   ],
   "/Locations/Guilds": [
     "The Snowfield Roses' Pavilion"
