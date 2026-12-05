@@ -1,0 +1,138 @@
+---
+{"dg-publish":true,"permalink":"/beneath-the-sword-of-winter-campain-story-map.canvas/","contentClasses":"canvas-page","dg-note-properties":{"":null}}
+---
+
+<div id="Beneath_the_Sword_of_Winter_Campain_-_Story_Mapcanvas" class="canvas-wrapper hide">
+	<svg class="canvas-background">
+		<defs>
+			<pattern id="canvas-grid-Beneath_the_Sword_of_Winter_Campain_-_Story_Mapcanvas" width="25" height="25" patternUnits="userSpaceOnUse">
+				<circle r="1.5" cx="12.5" cy="12.5"></circle>
+			</pattern>
+		</defs>
+		<rect width="100%" height="100%" fill="url(#canvas-grid-Beneath_the_Sword_of_Winter_Campain_-_Story_Mapcanvas)"></rect>
+	</svg>
+	<div class="canvas">
+		<svg class="canvas-edges-container" style="position:absolute;width:1px;height:1px;overflow:visible;">
+			<defs><marker id="arrow-53dfdd" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+			<path d="M0,0.5 L5,3 L0,5.5" fill="none" stroke="#53dfdd" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+		<marker id="arrow-53dfdd-start" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+			<path d="M6,0.5 L1,3 L6,5.5" fill="none" stroke="#53dfdd" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+<marker id="arrow-vartextmuted" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto" markerUnits="strokeWidth">
+			<path d="M0,0.5 L5,3 L0,5.5" fill="none" stroke="var(--text-muted)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker>
+		<marker id="arrow-vartextmuted-start" markerWidth="6" markerHeight="6" refX="1" refY="3" orient="auto-start-reverse" markerUnits="strokeWidth">
+			<path d="M6,0.5 L1,3 L6,5.5" fill="none" stroke="var(--text-muted)" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" />
+		</marker><filter x="-0.1" y="-0.1" width="1.2" height="1.3" id="edge-label-bg">
+			<feFlood flood-color="var(--background-primary)" flood-opacity="1" result="bg"/>
+			<feMerge>
+				<feMergeNode in="bg"/>
+				<feMergeNode in="SourceGraphic"/>
+			</feMerge>
+		</filter></defs><path d="M 742.5 1807 C 742.5 1900.2002145920276, 743 1946.7997854079724, 743 2040" fill="none" stroke="#53dfdd" stroke-width="2" class="canvas-edge" data-edge-id="1f8dcc4d442755ed"  marker-end="url(#arrow-53dfdd)" />
+<path d="M 1117 1463.5 C 1224.2134319943168 1463.5, 1268.7865680056832 1532.5, 1376 1532.5" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="40f328ce41b45d20"  marker-end="url(#arrow-vartextmuted)" />
+<path d="M -227 1336 C 16.402958075698024 1336, 124.59704192430198 1463.5, 368 1463.5" fill="none" stroke="#53dfdd" stroke-width="2" class="canvas-edge" data-edge-id="589aaf5b9d54481b"  marker-end="url(#arrow-53dfdd)" />
+<path d="M 756 420 C 756 851.4248022541125, 151.42480225411248 720, -280 720" fill="none" stroke="#53dfdd" stroke-width="2" class="canvas-edge" data-edge-id="9bb39d211a57254b"  marker-end="url(#arrow-53dfdd)" /><text x="399.7843008452922" y="731.7843008452921" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#53dfdd">The Party Meets Here</text>
+<path d="M -600 880 C -600 984.1408661381304, -573.5 1034.8591338618696, -573.5 1139" fill="none" stroke="#53dfdd" stroke-width="2" class="canvas-edge" data-edge-id="8a2803f6f1f8548c"  marker-end="url(#arrow-53dfdd)" /><text x="-586.75" y="1009.5" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="#53dfdd">The Party goes on their first quest</text>
+<path d="M -573.5 1533 C -573.5 1743.20038058957, -789.7996194104302 1840, -1000 1840" fill="none" stroke="var(--text-muted)" stroke-width="2" class="canvas-edge" data-edge-id="dcfeecca44a11eec"  marker-end="url(#arrow-vartextmuted)" /><text x="-707.9248572789113" y="1765.3251427210887" class="canvas-edge-label" filter="url(#edge-label-bg)" fill="var(--text-muted)">Where and who is Zalde?</text>
+		</svg>
+		<div class="canvas-node canvas-node-group has-color" data-node-id="4ff9348857e129c1" style="transform: translate(-396px, -400px); width: 2304px; height: 820px; --canvas-color: #44cf6e; ">
+	<div class="canvas-node-label">The Party</div>
+</div>
+<div class="canvas-node canvas-node-text " data-node-id="42360136fb0dab4f" style="transform: translate(324px, 2040px); width: 838px; height: 440px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-rendered">
+			<div class="canvas-node-text-content" data-markdown="CjxkaXYgY2xhc3M9InRyYW5zY2x1c2lvbiBpbnRlcm5hbC1lbWJlZCBpcy1sb2FkZWQiPjxhIGNsYXNzPSJtYXJrZG93bi1lbWJlZC1saW5rIiBocmVmPSIvbG9ncy9zZXNzaW9uLTEtbG9nLyM3LWFmdGVybWF0aC1hbmQtbmV3LWxlYWRzIiBhcmlhLWxhYmVsPSJPcGVuIGxpbmsiPjxzdmcgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB3aWR0aD0iMjQiIGhlaWdodD0iMjQiIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJjdXJyZW50Q29sb3IiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBjbGFzcz0ic3ZnLWljb24gbHVjaWRlLWxpbmsiPjxwYXRoIGQ9Ik0xMCAxM2E1IDUgMCAwIDAgNy41NC41NGwzLTNhNSA1IDAgMCAwLTcuMDctNy4wN2wtMS43MiAxLjcxIj48L3BhdGg+PHBhdGggZD0iTTE0IDExYTUgNSAwIDAgMC03LjU0LS41NGwtMyAzYTUgNSAwIDAgMCA3LjA3IDcuMDdsMS43MS0xLjcxIj48L3BhdGg+PC9zdmc+PC9hPjxkaXYgY2xhc3M9Im1hcmtkb3duLWVtYmVkIj4KCgoKIyMjIyA3LiBBZnRlcm1hdGggJiBOZXcgTGVhZHMKVGhlIHNoZWVyIGRlc3RydWN0aW9uIG9mIHRoZSBiYXR0bGUgbGVhdmVzIHRoZSBlbmVtaWVzJyBib2RpZXMgdG9vIHB1bHZlcml6ZWQgdG8gaGFydmVzdCwgdGhvdWdoIFNldGFudGEgcmVjb3ZlcnMgdGhyZWUgKipTd29yZCBTaGFyZHMqKiBmcm9tIHRoZSBncm91bmQuIEluc3BlY3RpbmcgdGhlIENyeW9ibGF6J3Mgc2NhdmVuZ2VkIGZ1ciBzYWNrcywgdGhlIHBhcnR5IGZpbmRzIHJhcmUgaGVyYnMgYW5kIHZhbHVhYmxlICoqSWNlcGlsbGFyIFRvdHMqKiB3b3J0aCByb3VnaGx5IDYwMCBHYW1lbHMsIHdoaWNoIE5pZWJlIGluc2lzdHMgdGhlIGhlcm9lcyBrZWVwIGFzIHRoYW5rcy4KCkJlZm9yZSBiZWdpbm5pbmcgdGhlIHRyZWsgYmFjayB0byAqVGhlIFVwcGVyIENyb2NrJ3MgQnJpbmsqLCBOaWViZSBzaGFyZXMgdHdvIGNydWNpYWwgbGVhZHMgZm9yIGZ1dHVyZSBleHBlZGl0aW9uczoKKiAqKlRoZSBQb21lZ3JhbmF0ZSBDb2Nvb246KiogTG9jYXRlZCBkZWVwZXIgdW5kZXJncm91bmQgdG93YXJkIHRoZSBjZW50ZXIgb2YgdGhlIENyb2NrLCB0aGlzIGFkdmVudHVyZXIgaHViIGlzIHdoZXJlIHRoZSBMZXByZWNoYXVuIG1lcmNoYW50ICoqWmFsZGUqKiBjYW4gbGlrZWx5IGJlIGZvdW5k4oCUdGhvdWdoIHRoZSByZWNlbnQgYXZhbGFuY2hlIGhhcyBsaWtlbHkgYmxvY2tlZCB0aGUgdHVubmVscyBsZWFkaW5nIHRoZXJlLgoqICoqVW5leHBsb3JlZCBTaGFmdDoqKiBOZWFyIHRoZSBydWluZWQgdGF2ZXJuIHdoZXJlIGhlIHdhcyBoaWRpbmcsIE5pZWJlIGRpc2NvdmVyZWQgYSBkZWVwLCB1bm5hdHVyYWxseSBzbW9vdGggdmVydGljYWwgc2hhZnQgbGVhZGluZyBzdHJhaWdodCBkb3duIGludG8gdGhlIGVhcnRoLCBzcGFya2luZyBBbWFkZXVzJ3MgY3VyaW9zaXR5IGFib3V0IGhpZGRlbiBhcm1hbWVudHMgYmVuZWF0aCBOaWZsZ2kncyBjb3JlLgoKLS0tCgoKPC9kaXY+PC9kaXY+Cg=="></div>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="8a3fa3763181686b" data-file-path="Logs/Session 1 - Log.md" style="transform: translate(368px, 1120px); width: 749px; height: 687px; ">
+	<div class="canvas-node-label">Session 1 - Log</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/logs/session-1-log//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="ad964d0541d22a75" data-file-path="PCs/Setanta.md" style="transform: translate(960px, -300px); width: 452px; height: 700px; ">
+	<div class="canvas-node-label">Setanta</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/setanta//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="e996beb759081528" data-file-path="PCs/Divinious the Tabbit.md" style="transform: translate(-376px, -300px); width: 400px; height: 691px; ">
+	<div class="canvas-node-label">Divinious the Tabbit</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/divinious-the-tabbit//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="72062ced1b4724d7" data-file-path="PCs/Rakka.md" style="transform: translate(520px, -300px); width: 400px; height: 682px; ">
+	<div class="canvas-node-label">Rakka</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/rakka//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="4a0bbd7c77c8349f" data-file-path="PCs/Melty.md" style="transform: translate(80px, -300px); width: 400px; height: 642px; ">
+	<div class="canvas-node-label">Melty</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/melty//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="c889fe95c8ef9f17" data-file-path="NPCs/Zalde.md" style="transform: translate(-1400px, 1640px); width: 400px; height: 400px; ">
+	<div class="canvas-node-label">Zalde</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/np-cs/zalde//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="0dd8ad73289ec59b" data-file-path="Divi&#039;s Notes/Quest 1 - Cold Depths of the Villiage Ruins.md" style="transform: translate(-920px, 1139px); width: 693px; height: 394px; ">
+	<div class="canvas-node-label">Quest 1 - Cold Depths of the Villiage Ruins</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/divi-s-notes/quest-1-cold-depths-of-the-villiage-ruins//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="bf5569b9c321ea48" data-file-path="Locations/Guilds/The Snowfield Roses&#039; Pavilion.md" style="transform: translate(-920px, 560px); width: 640px; height: 320px; ">
+	<div class="canvas-node-label">The Snowfield Roses&#039; Pavilion</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/locations/guilds/the-snowfield-roses-pavilion//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="a823aa8b631802df" data-file-path="Monster-Log/Cryoblaz - lv 2.md" style="transform: translate(1376px, 1237px); width: 596px; height: 591px; ">
+	<div class="canvas-node-label">Cryoblaz - lv 2</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/monster-log/cryoblaz-lv-2//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="c4e485e777cffc01" data-file-path="PCs/Amadeus.md" style="transform: translate(1460px, -300px); width: 428px; height: 620px; ">
+	<div class="canvas-node-label">Amadeus</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/amadeus//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file canvas-node-image " data-node-id="94f11442cd87c015" style="transform: translate(-1360px, 880px); width: 400px; height: 304px; ">
+	<div class="canvas-node-container">
+		<div class="canvas-node-content image-embed">
+			<img src="/img/user/Media/Pasted%20image%2020261205103942.png" alt="Pasted image 20261205103942.png" loading="lazy" />
+		</div>
+	</div>
+</div>
+	</div>
+</div>
