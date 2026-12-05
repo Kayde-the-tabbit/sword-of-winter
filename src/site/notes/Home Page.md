@@ -1,11 +1,11 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T12:03:35.819-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T12:04:55.754-06:00","dg-note-properties":{}}
 ---
 
 # Welcome to Niflgi
 
 
-This Digital Garden is a journal of Divinious the Tabbit.
+This Digital Garden is a journal of Divinious the Tabbit's time in [[Locations/Niflgi\|Niflgi]].
 
 
 # Session Logs
