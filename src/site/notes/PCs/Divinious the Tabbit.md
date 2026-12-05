@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/p-cs/divinious-the-tabbit/","ctime":"2026-12-05T09:57:17.234-06:00","mtime":"2026-12-05T11:49:31.134-06:00","dg-note-properties":{"created":"<% tp.date.now(\"YYYY-MM-DD\") %>","tags":null,"type":"Note","race":"Tabbit","class":"Fairy Tamer"}}
+{"dg-publish":true,"permalink":"/p-cs/divinious-the-tabbit/","ctime":"2026-12-05T09:57:17.234-06:00","mtime":"2026-12-05T12:11:54.708-06:00","dg-note-properties":{"created":"<% tp.date.now(\"YYYY-MM-DD\") %>","tags":null,"type":"Note","race":"Tabbit","class":"Fairy Tamer"}}
 ---
 
 # Description
@@ -10,4 +10,10 @@
 
 
 # Notable Events
+
+
+| Exp Log                                                        | XP   |
+| -------------------------------------------------------------- | ---- |
+| Failure during [[Divi's Notes/Quest 1 - Cold Depths of the Villiage Ruins\|Quest 1 - Cold Depths of the Villiage Ruins]] | 50   |
+| Completion of [[Divi's Notes/Quest 1 - Cold Depths of the Villiage Ruins\|Quest 1 - Cold Depths of the Villiage Ruins]]  | 1170 |
 
