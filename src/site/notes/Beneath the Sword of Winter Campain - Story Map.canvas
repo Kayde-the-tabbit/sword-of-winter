@@ -55,14 +55,6 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="ad964d0541d22a75" data-file-path="PCs/Setanta.md" style="transform: translate(960px, -300px); width: 452px; height: 700px; ">
-	<div class="canvas-node-label">Setanta</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/p-cs/setanta//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
 <div class="canvas-node canvas-node-file " data-node-id="e996beb759081528" data-file-path="PCs/Divinious the Tabbit.md" style="transform: translate(-376px, -300px); width: 400px; height: 691px; ">
 	<div class="canvas-node-label">Divinious the Tabbit</div>
 	<div class="canvas-node-container">
@@ -87,14 +79,6 @@
 		</div>
 	</div>
 </div>
-<div class="canvas-node canvas-node-file " data-node-id="c889fe95c8ef9f17" data-file-path="NPCs/Zalde.md" style="transform: translate(-1400px, 1640px); width: 400px; height: 400px; ">
-	<div class="canvas-node-label">Zalde</div>
-	<div class="canvas-node-container">
-		<div class="canvas-node-content markdown-embed">
-			<iframe src="/np-cs/zalde//" class="canvas-file-iframe" loading="lazy"></iframe>
-		</div>
-	</div>
-</div>
 <div class="canvas-node canvas-node-file " data-node-id="0dd8ad73289ec59b" data-file-path="Divi&#039;s Notes/Quest 1 - Cold Depths of the Villiage Ruins.md" style="transform: translate(-920px, 1139px); width: 693px; height: 394px; ">
 	<div class="canvas-node-label">Quest 1 - Cold Depths of the Villiage Ruins</div>
 	<div class="canvas-node-container">
@@ -108,6 +92,22 @@
 	<div class="canvas-node-container">
 		<div class="canvas-node-content markdown-embed">
 			<iframe src="/locations/guilds/the-snowfield-roses-pavilion//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="ad964d0541d22a75" data-file-path="PCs/Setanta.md" style="transform: translate(960px, -300px); width: 452px; height: 700px; ">
+	<div class="canvas-node-label">Setanta</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/p-cs/setanta//" class="canvas-file-iframe" loading="lazy"></iframe>
+		</div>
+	</div>
+</div>
+<div class="canvas-node canvas-node-file " data-node-id="c889fe95c8ef9f17" data-file-path="NPCs/Zalde.md" style="transform: translate(-1400px, 1640px); width: 400px; height: 400px; ">
+	<div class="canvas-node-label">Zalde</div>
+	<div class="canvas-node-container">
+		<div class="canvas-node-content markdown-embed">
+			<iframe src="/np-cs/zalde//" class="canvas-file-iframe" loading="lazy"></iframe>
 		</div>
 	</div>
 </div>

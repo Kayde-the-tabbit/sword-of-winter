@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T11:33:42.807-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T12:03:35.819-06:00","dg-note-properties":{}}
 ---
 
 # Welcome to Niflgi
@@ -7,14 +7,6 @@
 
 This Digital Garden is a journal of Divinious the Tabbit.
 
-
-## Party
-
-[[PCs/Amadeus\|Amadeus]]
-[[PCs/Setanta\|Setanta]]
-[[PCs/Melty\|Melty]]
-[[PCs/Divinious the Tabbit\|Divinious the Tabbit]]
-[[PCs/Rakka\|Rakka]]
 
 # Session Logs
 
@@ -26,4 +18,16 @@ Below you will find links to the logs, these are AI summaries and can be used fo
 
 Good ole' fashion player notes.
 
+[[Beneath the Sword of Winter Campain - Story Map.canvas\|Divi's Timeline Map]]
+
 [[Divi's Notes/Quest 1 - Cold Depths of the Villiage Ruins\|Quest 1 - Cold Depths of the Villiage Ruins]]
+
+
+
+## Party
+
+[[PCs/Amadeus\|Amadeus]]
+[[PCs/Setanta\|Setanta]]
+[[PCs/Melty\|Melty]]
+[[PCs/Divinious the Tabbit\|Divinious the Tabbit]]
+[[PCs/Rakka\|Rakka]]
