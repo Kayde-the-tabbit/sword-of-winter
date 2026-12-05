@@ -15,3 +15,7 @@ This Digital Garden is a journal of Divinious the Tabbit.
 [[PCs/Melty\|Melty]]
 [[PCs/Divinious the Tabbit\|Divinious the Tabbit]]
 [[PCs/Rakka\|Rakka]]
+
+# Session Logs
+
+[[Logs/Session 1 - Log\|Session 1 - Log]]
