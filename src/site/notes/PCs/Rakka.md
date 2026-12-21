@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/p-cs/rakka/","ctime":"2026-12-05T10:03:05.000-06:00","mtime":"2026-12-05T11:49:54.317-06:00","dg-note-properties":{"created":"<% tp.date.now(\"YYYY-MM-DD\") %>","tags":null,"type":null,"race":"Lycan","class":"Rider"}}
+{"dg-publish":true,"permalink":"/p-cs/rakka/","ctime":"2026-12-05T11:03:05.000-05:00","mtime":"2026-12-05T12:49:54.317-05:00","dg-note-properties":{"created":"<% tp.date.now(\"YYYY-MM-DD\") %>","tags":null,"type":null,"race":"Lycan","class":"Rider"}}
 ---
 
 # Description

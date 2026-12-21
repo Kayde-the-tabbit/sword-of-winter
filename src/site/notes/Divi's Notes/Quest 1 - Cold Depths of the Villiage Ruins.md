@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/divi-s-notes/quest-1-cold-depths-of-the-villiage-ruins/","ctime":"2026-12-05T10:03:39.872-06:00","mtime":"2026-12-06T13:12:12.768-06:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":"Note"}}
+{"dg-publish":true,"permalink":"/divi-s-notes/quest-1-cold-depths-of-the-villiage-ruins/","ctime":"2026-12-05T11:03:39.872-05:00","mtime":"2026-12-06T14:12:12.768-05:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":"Note"}}
 ---
 
 #DivisNotes

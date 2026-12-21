@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/monster-log/goblin-initiate-lv-3/","ctime":"2026-12-05T14:04:36.289-06:00","mtime":"2026-12-05T14:08:55.993-06:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":null,"race":null,"class":null}}
+{"dg-publish":true,"permalink":"/monster-log/goblin-initiate-lv-3/","ctime":"2026-12-05T15:04:36.289-05:00","mtime":"2026-12-05T15:08:55.993-05:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":null,"race":null,"class":null}}
 ---
 
 

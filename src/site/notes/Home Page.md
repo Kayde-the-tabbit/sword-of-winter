@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T10:22:11.197-06:00","mtime":"2026-12-05T13:07:09.049-06:00","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/home-page/","tags":["gardenEntry"],"ctime":"2026-12-05T11:22:11.197-05:00","mtime":"2026-12-05T14:07:09.049-05:00","dg-note-properties":{}}
 ---
 
 # Welcome to Niflgi

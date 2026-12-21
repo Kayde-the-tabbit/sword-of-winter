@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/monster-log/cryoblaz-lv-2/","ctime":"2026-12-05T11:15:20.252-06:00","mtime":"2026-12-05T11:35:42.716-06:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":null,"race":null,"class":null}}
+{"dg-publish":true,"permalink":"/monster-log/cryoblaz-lv-2/","ctime":"2026-12-05T12:15:20.252-05:00","mtime":"2026-12-05T12:35:42.716-05:00","dg-note-properties":{"created":"2026-12-05","tags":null,"type":null,"race":null,"class":null}}
 ---
 
 # Description

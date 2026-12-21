@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/np-cs/chelson/","ctime":"2026-12-05T10:38:56.268-06:00","mtime":"2026-12-05T11:37:54.241-06:00","dg-note-properties":{"created":"<% tp.date.now(\"YYYY-MM-DD\") %>","tags":null,"type":null,"race":null,"class":null}}
+{"dg-publish":true,"permalink":"/np-cs/chelson/","ctime":"2026-12-05T11:38:56.268-05:00","mtime":"2026-12-05T12:37:54.241-05:00","dg-note-properties":{"created":"<% tp.date.now(\"YYYY-MM-DD\") %>","tags":null,"type":null,"race":null,"class":null}}
 ---
 
 # Description
